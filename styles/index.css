@@ -6,3 +6,16 @@ h1 {
     text-align: center;
     font-family: "Oswald", sans-serif;
 }
+
+section {
+    text-align: center;
+    width: 100%;
+    height: 100%;
+    font-family: "Open Sans", sans-serif;
+    line-height: 160%;
+    box-sizing: 5px;
+}
+
+.fa-solid{
+    color: aquamarine;
+}
